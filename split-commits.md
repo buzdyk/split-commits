@@ -1,1 +1,0 @@
-/Users/riouske/wrk/image-classifier/skills/split-commits/split-commits.md
